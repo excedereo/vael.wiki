@@ -24,4 +24,4 @@ Vael is a desktop app for Claude Code on Windows. This wiki covers what does not
 - **[Troubleshooting](Troubleshooting)**
 - **[Architecture](Architecture)**: for contributors
 
-> The app interface is in Russian for now. Wiki pages name the Russian labels in brackets where it helps, e.g. *Summaries* (*Пересказы*).
+> The interface is available in English and Russian: you choose on first launch and can switch in *Settings → Interface → Language*. Wiki pages give the Russian label in brackets where it helps, e.g. *Summaries* (*Пересказы*).

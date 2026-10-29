@@ -6,6 +6,10 @@ Download `Vael-Setup-x.y.z.exe` from [Releases](https://github.com/excedereo/vae
 
 **SmartScreen or Defender warns about the file.** The installer is not code-signed yet, and a new unsigned file has no reputation with Microsoft, so Windows shows a warning. Click *More info → Run anyway*. If you want to be sure, upload the file to [VirusTotal](https://www.virustotal.com) first. Past releases came back clean.
 
+## 1½. Language
+
+The very first screen asks for the interface language, English or Russian. You can change it later in *Settings → Interface*. Switching reloads the window, and running sessions keep going.
+
 ## 2. Claude Code
 
 Vael runs the real `claude` CLI, so it has to be installed. On start Vael checks for it **before anything else**, because without it even logging in will not work.
